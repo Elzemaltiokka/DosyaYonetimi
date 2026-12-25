@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Bilgisayarınızda farklı bir .NET sürümü varsa (ör. net6.0, net7.0, net9.0) burayı değiştirin. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>DosyaYonetimi</RootNamespace>
+  </PropertyGroup>
+
+</Project>
