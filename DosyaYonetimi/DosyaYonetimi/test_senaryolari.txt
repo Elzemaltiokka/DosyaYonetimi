@@ -1,0 +1,45 @@
+help
+demo
+tree
+ls
+cd Belgeler/Okul
+pwd
+cd ../..
+cd
+dfs /Belgeler
+postorder /Belgeler
+bfs
+find *.txt
+find yokboyle
+info /Belgeler
+du
+stats
+mkdir "Okul Notları"
+rename "Okul Notları" Arsiv
+mv Arsiv Belgeler
+mkdir x/y
+mkdir -p x/y/z
+mkdir ..
+mkdir "kötü*isim"
+mv x x/y
+mv x/y/z .
+cp Belgeler Yedek
+cp Belgeler Belgeler/Okul
+write notlar.txt ilk satır
+append notlar.txt ikinci satır
+cat notlar.txt
+cd Belgeler/Okul
+rm /Belgeler
+rm /
+cd /
+rm Yedek
+h
+rm Yedek
+E
+rm -f x z
+tree
+save agac.json
+load agac.json
+e
+stats
+exit
