@@ -1,0 +1,10 @@
+# Visual Studio ve .NET derleme çıktıları (GitHub'a yüklenmez)
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Yedekler ve test senaryosunun ürettiği dosya
+*.yedek
+agac.json
